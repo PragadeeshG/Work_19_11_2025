@@ -1,0 +1,15 @@
+create table if not exists file_plan_service_account_response(
+file_plan_mapping_id Integer not null,
+file_plan_mapping_owner varchar(255) null,
+active_account char null,
+file_plan_mapping_type_id Integer null,
+file_plan_mapping_type varchar(255) null,
+file_plan_mapping_status varchar(255) null,
+file_plan_mapping_description Integer null,
+authorizer_count Integer null,
+account_country_code varchar(255) null,
+account_region_code Integer null,
+account_definition varchar(255) null,
+status varchar(255) null,
+remarks varchar(255) null,
+constraint file_plan_service_account_response_pk primary key(file_plan_mapping_id));

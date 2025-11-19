@@ -1,0 +1,16 @@
+create table if not exists file_plan_service_account(
+policy_domain_name_key Integer not null,
+file_plan_mapping_code Integer null,
+file_plan_mapping_code_position varchar(255) null,
+file_plan_mapping_code_length varchar(255) null,
+file_plan_mapping_digits_position varchar(255) null,
+file_plan_mapping_digits_length varchar(255) null,
+json_valid char null,
+json_string varchar(255) null,
+base_object_name varchar(255) null,
+base_obj_serial_id varchar(255) null,
+json_length varchar(255) null,
+max_iteration varchar(255) null,
+longest_key varchar(255) null,
+hash_value varchar(255) null,
+constraint file_plan_service_account_pk primary key(policy_domain_name_key));
